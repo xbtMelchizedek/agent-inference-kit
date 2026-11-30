@@ -33,7 +33,8 @@
       "title": "Prove and track Flop compute spend",
       "tools": [
         "flop-receipt-root",
-        "flop-spend"
+        "flop-spend",
+        "flop-session-pay"
       ]
     }
   ],
@@ -108,6 +109,15 @@
       "page": "https://xbtmelchizedek.github.io/flop-spend/",
       "summary": "Has an address spent on Flop inference yet? Settled spend per address, re-read on chain, as a CLI, MCP tool and dashboard.",
       "run": "npx -y github:xbtMelchizedek/flop-spend has-spent 5GsXb3TmNGixuEsbtixqHnqWr9UQJ2M8bkqBQWteNekgF98S",
+      "metric": "flop-watch"
+    },
+    {
+      "id": "flop-session-pay",
+      "name": "flop-session-pay",
+      "repo": "HuKiFl1/flop-session-pay",
+      "page": "https://github.com/HuKiFl1/flop-session-pay#readme",
+      "summary": "Pays one inference call as a direct FLOP Testnet session from your own single wallet to an independent miner, under hard caps, with justweight-compatible chained receipts. MCP and a loopback OpenAI-compatible proxy.",
+      "run": "npx -y github:HuKiFl1/flop-session-pay preview \"hello world, one line please\"",
       "metric": "flop-watch"
     }
   ]

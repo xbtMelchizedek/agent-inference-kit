@@ -8,7 +8,7 @@ const SNAP = JSON.parse(readFileSync(new URL('./fixtures/snapshot.json', import.
 
 test('kit.json is valid: every tool in a job, one-line npx commands, known metrics', () => {
   assert.deepEqual(validateKit(kit), []);
-  assert.equal(kit.tools.length, 8);
+  assert.equal(kit.tools.length, 9);
 });
 
 test('the validator catches bad entries', () => {
